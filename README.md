@@ -1,75 +1,77 @@
+ <div align="center">
 
-<h1 align="center">Hi <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28px" height="28px"> I'm Rudra</h1>
-<h3 align="center">A passionate Full Stack developer</h3>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=2800&pause=900&color=7C9CFF&center=true&vCenter=true&width=650&lines=Hey%2C+I'm+Ru+%F0%9F%91%8B;Full+Stack+Developer;Exploring+AI+%26+LLMs" alt="Typing introduction" />
 
-[![](https://visitcount.itsvg.in/api?id=thakurrudra14&icon=0&color=8)](https://visitcount.itsvg.in)
+<p><em>Build with curiosity. Ship with purpose. Keep learning.</em></p>
 
-
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=thakurRUDRA14&theme=monokai&no-frame=false&no-bg=true&margin-w=4)
-
-
-
-# 💫 About Me:
-<p align="left">
-<br>🌟 Full Stack Developer | Data Structures & Algorithms Aficionado
-<br><br>🌱 I’m currently diving deep into Backend
-<br><br>💬 Ask me anything related to tech , development and other stuff.
-<br>
+<p>
+  <a href="https://linkedin.com/in/thakurrudra/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:engrudra14@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://x.com/thakur__rudra">
+    <img src="https://img.shields.io/badge/Twitter-000000?style=for-the-badge&logo=x&logoColor=white" />
+  </a>
 </p>
-<br>
 
-
-
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/thakurrudra) 
-[![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/thakur__rudra)
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://www.instagram.com/thakur._.rudra/) 
-[![Gmail Badge](https://img.shields.io/badge/-anilrudra0484@gmail.com-c14438?style=flat-square&logo=Gmail&logoColor=white&link=mailto:anilrudra0484@gmail.com)](mailto:anilrudra0484@gmail.com)
-
-
-
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=plastic&logo=c%2B%2B&logoColor=white) 
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=plastic&logo=c&logoColor=white) 
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=plastic&logo=javascript&logoColor=%23F7DF1E) 
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=plastic&logo=typescript&logoColor=white) 
-![Python](https://img.shields.io/badge/python-3670A0?style=plastic&logo=python&logoColor=ffdd54) 
-![Git](https://img.shields.io/badge/git-%23F14E32.svg?style=plastic&logo=git&logoColor=%23FFFFFF)
-![GitHub](https://img.shields.io/badge/github-%23000000.svg?style=plastic&logo=github&logoColor=%23FFFFFF)
-![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=plastic&logo=vercel&logoColor=white) 
-![HTML](https://img.shields.io/badge/html5-%23E34F26.svg?style=plastic&logo=html5&logoColor=%23FFFFFF)
-![CSS](https://img.shields.io/badge/css3-%231572B6.svg?style=plastic&logo=css3&logoColor=%23FFFFFF)
-![Tailwind CSS](https://img.shields.io/badge/tailwind%20css-%2338B2AC.svg?style=plastic&logo=tailwind-css&logoColor=%23FFFFFF)
-![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=plastic&logo=bootstrap&logoColor=white) 
-![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=plastic&logo=npm&logoColor=white) 
-![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=plastic&logo=vite&logoColor=white) 
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=plastic&logo=react&logoColor=%2361DAFB) 
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=plastic&logo=node.js&logoColor=white) 
-![Express](https://img.shields.io/badge/express-%23000000.svg?style=plastic&logo=express&logoColor=%23FFFFFF)
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=plastic&logo=mysql&logoColor=white) 
-![Mongoose](https://img.shields.io/badge/mongoose-%23000000.svg?style=plastic&logo=mongoose&logoColor=%23A7C7E7)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=plastic&logo=mongodb&logoColor=white) 
-![Axios](https://img.shields.io/badge/axios-%2318A8D1.svg?style=plastic&logo=axios&logoColor=%23FFFFFF)
-![JWT](https://img.shields.io/badge/JWT-black?style=plastic&logo=JSON%20web%20tokens) 
-![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=plastic&logo=redux&logoColor=%23FFFFFF)
-![Redux Toolkit](https://img.shields.io/badge/redux%20toolkit-%23593d88.svg?style=plastic&logo=redux&logoColor=%23FFFFFF)
-![Context API](https://img.shields.io/badge/context%20api-%2300B3A4.svg?style=plastic&logo=react&logoColor=%23FFFFFF)
-![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=plastic&logo=Canva&logoColor=white) 
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=plastic&logo=postman&logoColor=white) 
-![Firebase](https://img.shields.io/badge/firebase-%23000000.svg?style=plastic&logo=firebase&logoColor=%23FFCA28)
-
-
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"><h3 align="center"> 📊 GitHub Stats</h3>
-<div align="center">
-<a href="https://github.com/thakurrudra14">
-<img align="center" src="http://github-profile-summary-cards.vercel.app/api/cards/stats?username=thakurrudra14&theme=2077" height="180em" />
-<img align="center" src="http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=thakurrudra14&theme=2077" height="180em" />
-<img align="center" src="http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=thakurrudra14&theme=2077" height="180em" />
-<img align="center" src="http://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=thakurrudra14&theme=2077" height="180em" />
-<img align="center" src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=thakurrudra14&theme=2077" height="180em" />
 </div>
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"><h2 align="left">⚡Activity Graph:</h2>
-<img align="center" src="https://github-readme-activity-graph.vercel.app/graph?username=thakurrudra14&theme=tokyo-night"/>
+
+---
+
+### whoami
+
+I'm **Ru** - aka **Rudra**. 👾
+
+- 🎓 Computer Science undergrad at **KIET Group of Institutions**.
+- 💻 Full-stack developer who enjoys building products, APIs, and clean user experiences.
+- 🛠️ Currently building **KAZRAA**, an e-commerce venture, and sharpening my backend engineering skills.
+- 🧠 Exploring **Python, Machine Learning, Generative AI, LLMs, and AI agents**.
+- 🌱 Interested in open source, system design, and learning by building.
+
+### ⚡ What I work with
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=cpp,js,ts,python,react,nextjs,nodejs,nestjs,express,tailwind,postgres,prisma,mongodb,redis,docker,git,github,aws&theme=dark&perline=9" alt="Technology stack"/>
+</p>
+
+### 🧩 Beyond the code
+
+- 🏅 **AWS Certified Cloud Practitioner**
+- 📬 **Postman API Fundamentals Student Expert**
+- 🧠 Practising Data Structures & Algorithms with C++ on <a href="https://leetcode.com/u/thakurrudra/"><img src="https://img.shields.io/badge/-FFA116?&style=social&logo=leetcode&logoColor=black" alt="LeetCode"></a> and <a href="https://www.codechef.com/users/thakurrudra"><img src="https://img.shields.io/badge/-5B4638?&style=social&logo=codechef" alt="CodeChef"></a>.
+- 🤝 Always open to meaningful collaborations and open-source learning.
+
+### 📊 GitHub at a glance
+
+<div align="center">
+
+<img width="70%" src="https://streak-stats.demolab.com?user=thakurRUDRA14&theme=github-dark-blue&hide_border=true&background=0D1117&ring=7C9CFF&fire=7C9CFF&currStreakLabel=7C9CFF&sideLabels=C9D1D9&dates=8B949E" alt="GitHub streak"/>
+
+<br/>
+
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=thakurRUDRA14&theme=github_dark" alt="GitHub profile details"/>
+
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=thakurRUDRA14&theme=github_dark" alt="GitHub stats"/> <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=thakurRUDRA14&theme=github_dark&utcOffset=5.5" alt="Productive time"/>
+
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=thakurRUDRA14&theme=github_dark" alt="Most used languages"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=thakurRUDRA14&theme=github_dark" alt="Commit languages"/>
+
+<br/>
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=thakurRUDRA14&bg_color=0D1117&color=7C9CFF&line=7C9CFF&point=FFFFFF&area=true&hide_border=true" alt="GitHub contribution graph"/>
+
+</div>
+
+---
+
+<div align="center">
+
+**“First, solve the problem. Then, write the code.”**
+
+_Thanks for stopping by - see you in the commits._ ☕
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:161B22,100:526DFF&height=100&section=footer" width="100%" alt="Footer"/>
+
+</div>
